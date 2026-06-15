@@ -157,7 +157,7 @@ We welcome contributions to improve this project!
 
 1. **Fork the Repository**
    ```bash
-   git clone https://github.com/yourusername/promotion-claim-page.git
+   git clone https://github.com/basaran3mir/promotion-claim-page.git
    ```
 
 2. **Create a Feature Branch**
@@ -201,7 +201,4 @@ You are free to use, modify, and distribute this project for personal and commer
 
 ## Contact
 
-For questions, suggestions, or support, please reach out:
-
-- **GitHub Issues**: [Open an issue](https://github.com/basaran3mir/promotion-claim-page/issues)
-- **Discord**: [Join our community](https://discord.gg/yourserver)
+For questions, feature requests, or bug reports, please open an issue in this repository.
